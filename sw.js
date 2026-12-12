@@ -1,5 +1,5 @@
 /* Chuddha Maharaj - service worker: offline support + installability */
-const VERSION = 'cm-v3';
+const VERSION = 'cm-v4';
 const SHELL = ['./', './index.html', './manifest.webmanifest',
   './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 
